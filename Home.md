@@ -1,11 +1,29 @@
-****Bienvenido a la wiki de la asignatura MECATRONICA-2024-2025!****
-
-<br>
 <br>
 
-**SESIÓN 11 SEPTIEMBRE**
+## ****Bienvenido a la wiki de la asignatura MECATRONICA-2024-2025!****
+
+<br>
+
+
+Soy Elisa, estudiante de Ingería Robótica Software en la universidad Rey Juan Carlos.
+Dentro de la robótica, lo que más me llama la atención es el "cacharreo", es decir, trabajar con el hardware y ver cómo las ideas se materializan.
+También me gusta mucho el campo de la inteligencia artificial.
+
+<br>
+
+Esta wiki ha sido creada para ir documentando lo que vamos haciendo en la asignatura de Mecatrónica.
+
+<br>
+
+
 
 ***
+
+
+<br>
+
+## **SESIÓN 11 SEPTIEMBRE**
+
 Hemos aprendido a hacer commits y push desde visual code.
 
 También cómo añadir imagenes/gifs en un fichero.
