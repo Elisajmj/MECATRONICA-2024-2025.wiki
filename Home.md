@@ -4,6 +4,11 @@
 
 <br>
 
+<details>
+
+<summary>Introducción</summary>
+
+<br>
 
 Soy Elisa, estudiante de Ingería Robótica Software en la universidad Rey Juan Carlos.
 Dentro de la robótica, lo que más me llama la atención es el "cacharreo", es decir, trabajar con el hardware y ver cómo las ideas se materializan.
@@ -15,14 +20,20 @@ Esta wiki ha sido creada para ir documentando lo que vamos haciendo en la asigna
 
 <br>
 
+</details>
+
+
 
 
 ***
 
+<details>
 
 <br>
 
-## **SESIÓN 11 SEPTIEMBRE**
+<summary>SESIÓN 11 SEPTIEMBRE</summary>
+
+<br>
 
 Hemos aprendido a hacer commits y push desde visual code.
 
@@ -41,3 +52,31 @@ Repo de práctica de los conocimientos:
 
 <img src="https://github.com/user-attachments/assets/b28c1e3f-ef4e-4942-bc38-f2a5b06e205a" alt="Descripción de la imagen" width="600">
 
+
+<br>
+<br>
+<br>
+
+
+> [!NOTE]
+> Información importante que los usuarios deben saber
+
+<br>
+
+
+> [!WARNING]
+> Información importante que requiere revisión
+
+
+# Tareas de esta semana hechas
+
+- [x] Créate el repositorio Mecatronica-2024-2025 en tu cuenta personal de github
+- [x] Créate una wiki en el repositorio Mecatrónica-2024-2025. Ahí estará tu bitácora personal
+- [x] Elige un responsable de tu grupo de trabajo
+- [x] El responsable debe crear el repositorio Mecatronica-Proyectos
+- [x] El responsable dede crear la wiki en el repositorio Mecatronica-Proyectos
+- [x] Haz los ejemplos de la sesión presencial
+- [x] ¡Haz los retos! :tada:
+
+
+</details>
