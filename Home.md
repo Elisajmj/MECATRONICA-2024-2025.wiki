@@ -35,9 +35,22 @@ Esta wiki ha sido creada para ir documentando lo que vamos haciendo en la asigna
 
 <br>
 
-Hemos aprendido a hacer commits y push desde visual code.
+En la sesión de hoy hemos aprendido:
 
-También cómo añadir imagenes/gifs en un fichero.
+* Hacer commits y push desde visual code.
+* Añadir imagenes/gifs en ficheros
+* Cómo utilizar el Markdown
+
+
+<br>
+
+
+Este enlace es el que he usado para practicar Markdown [markdown](https://github.com/myTeachingURJC/Mecatronica/wiki/L2:-Markdown-y-Github-Wiki)
+
+
+<br>
+
+**Ejemplo de imagen**
 
 ![shrek-shrek-rizz](https://github.com/user-attachments/assets/4c792ca8-907f-41e5-b537-26856d22801f)
  
