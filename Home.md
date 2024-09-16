@@ -106,3 +106,13 @@ Repo de práctica de los conocimientos:
 
 
 </details>
+
+
+<br>
+
+<details>
+
+<summary><b>SESIÓN 16 SEPTIEMBRE</b></summary>
+
+<br>
+</details>
