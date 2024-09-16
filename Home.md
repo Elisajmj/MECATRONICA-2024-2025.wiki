@@ -11,7 +11,7 @@
 
 <details>
 
-<summary>Introducción</summary>
+<summary><b>Introducción</b></summary>
 
 <br>
 
@@ -44,7 +44,7 @@ Esta wiki ha sido creada para ir documentando lo que vamos haciendo en la asigna
 
 <br>
 
-<summary>SESIÓN 11 SEPTIEMBRE</summary>
+<summary><b>SESIÓN 11 SEPTIEMBRE</b></summary>
 
 <br>
 
