@@ -108,7 +108,8 @@ Repo de práctica de los conocimientos:
 </details>
 
 
-<br>
+***
+
 
 <details>
 
