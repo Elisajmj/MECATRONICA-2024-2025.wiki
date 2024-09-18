@@ -1,6 +1,3 @@
-<details>
-
-<br>
 
 <summary><b>Tareas</b></summary>
 
@@ -8,9 +5,9 @@
 
 En la sesión de hoy hemos aprendido:
 
-* Hacer commits y push desde visual code.
-* Añadir imagenes/gifs en ficheros
-* Cómo utilizar el Markdown
+- Hacer commits y push desde visual code.
+- Añadir imagenes/gifs en ficheros
+- Cómo utilizar el Markdown
 
 
 <br>
@@ -51,6 +48,10 @@ Repo de práctica de los conocimientos:
 > [!WARNING]
 > Información importante que requiere revisión
 
+<br>
+
+
+<details>
 
 # Tareas de esta semana hechas
 
