@@ -1,0 +1,68 @@
+<details>
+
+<br>
+
+<summary><b>Tareas</b></summary>
+
+<br>
+
+En la sesión de hoy hemos aprendido:
+
+* Hacer commits y push desde visual code.
+* Añadir imagenes/gifs en ficheros
+* Cómo utilizar el Markdown
+
+
+<br>
+
+
+Este enlace es el que he usado para practicar Markdown [markdown](https://github.com/myTeachingURJC/Mecatronica/wiki/L2:-Markdown-y-Github-Wiki)
+
+
+<br>
+
+**Ejemplo de imagen**
+
+![shrek-shrek-rizz](https://github.com/user-attachments/assets/4c792ca8-907f-41e5-b537-26856d22801f)
+ 
+
+
+<br>
+<br>
+<br>
+
+
+Repo de práctica de los conocimientos:
+
+<img src="https://github.com/user-attachments/assets/b28c1e3f-ef4e-4942-bc38-f2a5b06e205a" alt="Descripción de la imagen" width="600">
+
+
+<br>
+<br>
+<br>
+
+
+> [!NOTE]
+> Información importante que los usuarios deben saber
+
+<br>
+
+
+> [!WARNING]
+> Información importante que requiere revisión
+
+
+# Tareas de esta semana hechas
+
+- [x] Créate el repositorio Mecatronica-2024-2025 en tu cuenta personal de github
+- [x] Créate una wiki en el repositorio Mecatrónica-2024-2025. Ahí estará tu bitácora personal
+- [x] Elige un responsable de tu grupo de trabajo
+- [x] El responsable debe crear el repositorio Mecatronica-Proyectos
+- [x] El responsable dede crear la wiki en el repositorio Mecatronica-Proyectos
+- [x] Haz los ejemplos de la sesión presencial
+- [x] ¡Haz los retos! :tada:
+
+
+</details>
+
+
