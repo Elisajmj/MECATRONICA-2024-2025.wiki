@@ -51,7 +51,10 @@ Repo de práctica de los conocimientos:
 <br>
 
 
+
 <details>
+
+<summary><b>Tareas</b></summary>
 
 # Tareas de esta semana hechas
 
