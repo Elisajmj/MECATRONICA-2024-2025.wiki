@@ -108,36 +108,3 @@ Repo de práctica de los conocimientos:
 </details>
 
 
-***
-
-
-<details>
-
-<summary><b>SESIÓN 16 SEPTIEMBRE</b></summary>
-<br>
-
-- [x] Prueba los ejemplos de SVG, con vscode y el navegador
-- [x] Experimenta con el [Tutorial básico de SVG, del w3school (https://www.w3schools.com/graphics/svg_intro.asp)
-- [x] Instálate Inkscape 1.4-Beta3
-- [x] Experimenta con el Inkscape
-- [x] Guarda los ejemplos y ejercicios que hagas en tu repositorio personal. Descríbelos en la bitácora (¡Cuantos más commits, mejor!)
-
-
-<br>
-</details>
-
-
-***
-
-
-<details>
-
-<summary><b>SESIÓN 18 SEPTIEMBRE</b></summary>
-<br>
-
-- [x] Haz los ejemplos de la sesión presencial
-- [x] ¡Haz los retos!
-- [ ] Guarda los ejemplos y ejercicios que hagas en tu repositorio personal. Descríbelos en la bitácora (¡Cuantos más commits, mejor!)
-
-<br>
-</details>
