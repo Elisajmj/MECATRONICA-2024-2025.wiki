@@ -50,13 +50,23 @@ Algunos de los retos que he hecho:
 
 
 
+<br>
+
+- Duplicado de rectangulos:
+
 <img src="https://github.com/user-attachments/assets/e74d4319-0f72-4824-9108-1d35860c5d67" width="400">
 
 <br>
 
 <br/>
 
+- Rotación:
+
 <img src="https://github.com/user-attachments/assets/50790e27-061c-47bd-ac93-524bd6c665f8" width="400">
+
+<br>
+
+- Trazos curvos:
 
 <img src="https://github.com/user-attachments/assets/7409430e-a604-45e5-bbbb-47ead453193d" width="400">
 
