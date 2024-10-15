@@ -4,7 +4,16 @@ Esta semana hemos aprendido:
 
 Algunos de los retos que he hecho:
 
-<img src="https://github.com/user-attachments/assets/8d8695a4-9521-4da9-9f21-ccec490d99d3" widht="200">
+- Calcado:
+
+<img src="https://github.com/user-attachments/assets/2c35dff2-2a40-4dbe-a4c9-cc318a2ee74f"
+width="400">
+
+
+- Geometría constructiva:
+
+<img src="https://github.com/user-attachments/assets/8d8695a4-9521-4da9-9f21-ccec490d99d3" width="400">
+
 
 
 <details>
