@@ -13,8 +13,19 @@ Crear una vista de ensamblaje:
 
 ![ensam](https://github.com/user-attachments/assets/bd356ef9-fb03-42ef-8819-3d92f2cb6038)
 
+<br>
 
-<img src="https://github.com/user-attachments/assets/a0c9fa86-5fe0-44f9-ab9f-ad1e921e99a7" width="700">
+## Reto 1:
+
+<br>
+Modelado 3D de la mesa
+
+<br>
+<br>
+
+
+<img src="https://github.com/user-attachments/assets/c9824a2a-8d70-4728-83dd-7c0de3bb5250" width="700">
+
 
 <br>
 <br>
@@ -26,8 +37,8 @@ Crear una vista de ensamblaje:
 
 Reto 1: Mueble de ikea
 
-- [] Elige un mueble de Ikea
-- [] Modelado en 3D
+- [x] Elige un mueble de Ikea
+- [x] Modelado en 3D
 - [] Haz el ensamblaje
 - [] Genera los planos de las diferentes piezas que lo componen
 
