@@ -1,6 +1,4 @@
 
-<b>Tareas</b>
-
 <br>
 
 En la sesión de hoy hemos aprendido:
