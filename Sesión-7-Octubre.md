@@ -43,6 +43,16 @@ Esta semana hemos aprendido:
 
 <br>
 
+- Restricción angular
+
+<br>
+
+![image](https://github.com/user-attachments/assets/fcf1f6e3-8969-4046-bd64-b11113cc7bb7)
+
+<br>
+
+
+
 <details>
 
 <summary><b>Tareas</b></summary>
