@@ -9,3 +9,5 @@
 [Sesión 30 Septiembre](https://github.com/Elisajmj/MECATRONICA-2024-2025/wiki/Sesi%C3%B3n-30-Septiembre)
 
 [Sesión 2 Octubre](https://github.com/Elisajmj/MECATRONICA-2024-2025/wiki/Sesi%C3%B3n-2-Octubre)
+
+[Sesión 7 Octubre](https://github.com/Elisajmj/MECATRONICA-2024-2025/wiki/Sesi%C3%B3n-7-Octubre)
