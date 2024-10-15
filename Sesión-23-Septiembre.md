@@ -16,6 +16,10 @@ width="400">
 
 
 
+<img src="https://github.com/user-attachments/assets/5bcd9c3c-d81d-45f8-a235-9b0d8ca2b9d0"
+widht="200">
+
+
 <details>
 
 <summary><b>Tareas</b></summary>
