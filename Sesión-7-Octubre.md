@@ -35,6 +35,10 @@ Esta semana hemos aprendido:
 
 ![cota](https://github.com/user-attachments/assets/6a2d1fee-54f9-4d00-aa9a-14a5ff266c42)
 
+<br>
+
+
+![image](https://github.com/user-attachments/assets/e6c52d24-0c4a-4e88-b483-3853a0e2922d)
 
 
 <br>
