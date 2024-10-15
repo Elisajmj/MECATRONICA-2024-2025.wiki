@@ -1,10 +1,7 @@
 Esta semana hemos aprendido:
 - Aprender a dibujar planos de piezas con FreeCAD.
 
-<br>
-<br>
-
-Para poner una hoja en blanco para el plano podemos seguir los siguientes métodos:
+- Para poner una hoja en blanco para el plano podemos seguir los siguientes métodos:
 
 <br>
 
@@ -23,9 +20,24 @@ Para poner una hoja en blanco para el plano podemos seguir los siguientes métod
 
 <img src="https://github.com/user-attachments/assets/5871fa24-9cc8-4a05-a58b-e5538d61f47e" width="700">
 
+<br>
+<br>
+
+- Para añadir nuestro boceto en el plano:
+
+![put](https://github.com/user-attachments/assets/fa4ab498-d8bc-4fdb-82de-470b6377c3ce)
 
 <br>
 
+- Añadir cota:
+
+<br>
+
+![cota](https://github.com/user-attachments/assets/6a2d1fee-54f9-4d00-aa9a-14a5ff266c42)
+
+
+
+<br>
 
 <details>
 
