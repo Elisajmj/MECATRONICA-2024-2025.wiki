@@ -16,6 +16,14 @@ width="700">
 
 <br>
 
+Utilizando primitivas 2D podemos generar figuras 3D con la extrusión.
+
+<br>
+
+
+![image](https://github.com/user-attachments/assets/a9f107ff-0f1f-4dfb-9f5b-adcae77e633c)
+
+
 
 
 <details>
