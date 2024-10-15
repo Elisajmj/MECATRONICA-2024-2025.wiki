@@ -28,6 +28,11 @@ width="500">
 width="500">
 
 
+- Taladro
+
+<img src="https://github.com/user-attachments/assets/2ec679e4-a64d-455b-824e-9c7cbc9f7aaa"
+width="500">
+
 
 <details>
 
