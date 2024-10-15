@@ -1,1 +1,3 @@
 [Sesión 11 de Septiembre](https://github.com/Elisajmj/MECATRONICA-2024-2025/wiki/Sesi%C3%B3n-11-de-Septiembre)
+
+[Sesión 16 de Septiembre](https://github.com/Elisajmj/MECATRONICA-2024-2025/wiki/Sesi%C3%B3n-16-de-Septiembre)
