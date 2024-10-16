@@ -5,7 +5,19 @@ Esta semana hemos aprendido:
 <br>
 
 
-En esta sesión hemos investigado diferentes tipos de garras de animales.
+Lo primero que hemos hecho es investigar diferentes tipos de garras de animales o mandíbulas.
+Tras decidir que elemento para agarras cosas podemos usar.
+
+Para tomar contacto hemos utilizado nuestra propia mano.
+Tenemo que hacer un análisis de pinza (Qué artículaciones tiene y de qué tipo son).
+Tras estos pasos debemos hacer lo siguiente:
+
+- Sacar una foto de la mano con la pinza abierta y la pinza cerrada.
+- Dibujar las manos en Inkspace utilizando el calcado vectorial.
+- Tras el calcado pintamos la mano.
+- Obtener los puntos de interés.
+
+
 
 <br>
 
