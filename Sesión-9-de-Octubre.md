@@ -15,7 +15,7 @@ Crear una vista de ensamblaje:
 
 <br>
 
-## Reto 1:
+## Ensamblado de cero de Mesa Ikea:
 
 <br>
 Modelado 3D de la mesa
@@ -23,8 +23,8 @@ Modelado 3D de la mesa
 <br>
 <br>
 
+![tab](https://github.com/user-attachments/assets/64852c48-bf95-4a53-8e78-ed342c719351)
 
-<img src="https://github.com/user-attachments/assets/c9824a2a-8d70-4728-83dd-7c0de3bb5250" width="700">
 
 
 <br>
