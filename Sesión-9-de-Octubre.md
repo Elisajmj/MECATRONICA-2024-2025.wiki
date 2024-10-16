@@ -25,6 +25,13 @@ Modelado 3D de la mesa
 
 ![tab](https://github.com/user-attachments/assets/64852c48-bf95-4a53-8e78-ed342c719351)
 
+<br>
+
+Plano 2D de la mesa
+
+<br>
+
+![image](https://github.com/user-attachments/assets/5b837e80-290c-480e-a816-4e81da8bec17)
 
 
 <br>
