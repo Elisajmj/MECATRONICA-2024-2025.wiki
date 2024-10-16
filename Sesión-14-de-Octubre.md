@@ -4,6 +4,18 @@ Esta semana hemos aprendido:
 
 <br>
 
+
+En esta sesión hemos investigado diferentes tipos de garras de animales.
+
+<br>
+
+
+<img src="https://github.com/user-attachments/assets/3df6d69b-c117-47dc-baed-c58759b65aca" widht="100">
+
+
+
+
+
 <details>
 
 <summary><b>Tareas</b></summary>
