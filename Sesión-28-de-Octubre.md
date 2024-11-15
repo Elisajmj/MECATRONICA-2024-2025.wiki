@@ -5,7 +5,7 @@ En la sesión de hoy hemos aprendido:
 
 Lo primero que hemos hecho ha sido instalar KiCad entrando en la siguiente página: [KidCad](https://www.kicad.org/)
 
-Tenemos que seguir los siguentes pasos para instarlo:
+Tenemos que seguir los siguentes pasos para instarlo (Hay que asegurarse que utilizamos la version 8.0):
 
 ``` sh
 sudo add-apt-repository ppa:kicad/kicad-8.0-releases
