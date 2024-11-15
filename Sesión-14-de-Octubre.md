@@ -93,7 +93,7 @@ width="300">
 
 Reto 1: Diseña tu pinza simple pasiva
 
-¿Serás capaz de diseñar la pinza basada en tu mano?. El reto se consigue si el diseño es fabricable (CAD, ensamblaje y planos)
+- [x] ¿Serás capaz de diseñar la pinza basada en tu mano?. El reto se consigue si el diseño es fabricable (CAD, ensamblaje y planos)
 Si quieres diseñar otra pinza sencilla, pero inspirada en otro mecanismo que no sea la mano, ¡Adelante! Da rienda suelta a tu imaginación!. ¡Lo importante es practicar!
 
 
