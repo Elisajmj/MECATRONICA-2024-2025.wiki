@@ -41,6 +41,14 @@ width="400">
 <br>
 <br>
 
+El calcado de la mano 
+<br>
+<br>
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/6c4f972b-fbbe-4583-a31e-829cdbea4528"
+width="600">
+</p>
 
 <details>
 
