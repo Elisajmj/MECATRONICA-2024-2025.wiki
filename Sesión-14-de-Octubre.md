@@ -21,10 +21,16 @@ Tras estos pasos debemos hacer lo siguiente:
 
 <br>
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/3df6d69b-c117-47dc-baed-c58759b65aca" width="300">
+</p>
 
-<img src="https://github.com/user-attachments/assets/3df6d69b-c117-47dc-baed-c58759b65aca" width="300">
 
-### Reto 1: Diseña tu pinza simple pasiva
+<br>
+<br>
+<br>
+
+## Reto 1: Diseña tu pinza simple pasiva
 
 ![image](https://github.com/user-attachments/assets/45f4852c-cb37-4195-8f75-01e0de2c1346)
 
