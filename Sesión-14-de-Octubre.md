@@ -45,10 +45,26 @@ El calcado de la mano
 <br>
 <br>
 
+
 <p align="center">
-<img src="https://github.com/user-attachments/assets/6c4f972b-fbbe-4583-a31e-829cdbea4528"
+<img src="https://github.com/user-attachments/assets/8f938d6a-fd09-4046-ac2d-bed3cf1f4e25"
 width="600">
 </p>
+
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/55c5c027-bfda-4180-a689-4b2deee0291d"
+width="600">
+</p>
+
+Superposición de las posiciones de la mano
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/ae4b777d-eab4-487c-8f85-1a193fda480f"
+width="300">
+</p>
+
+
 
 <details>
 
