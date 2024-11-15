@@ -41,7 +41,7 @@ width="400">
 <br>
 <br>
 
-El calcado de la mano 
+**Calcado de la mano**
 <br>
 <br>
 
@@ -57,13 +57,33 @@ width="600">
 width="600">
 </p>
 
-Superposición de las posiciones de la mano
+**Superposición de las posiciones de la mano**
 
 <p align="center">
 <img src="https://github.com/user-attachments/assets/ae4b777d-eab4-487c-8f85-1a193fda480f"
 width="300">
 </p>
 
+**Modelo alámbrico del dedo gordo**
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/f8da5c2d-9ffe-42fe-98d2-126ac705dedc"
+width="600">
+</p>
+
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/2ccca030-5905-40b6-aaf7-dccfeb0bb62d"
+width="300">
+</p>
+
+
+**Pinza** 
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/b15c2f63-2768-4c2d-ac35-d2b898cca9b8"
+width="300">
+</p>
 
 
 <details>
