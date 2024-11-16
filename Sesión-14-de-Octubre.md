@@ -86,6 +86,14 @@ width="300">
 </p>
 
 
+**FreeCAD**
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/11c08ed6-bad6-49dd-809c-f39f16e64b0a"
+width="500">
+</p>
+
+
 <details>
 
 <summary><b>Tareas</b></summary>
