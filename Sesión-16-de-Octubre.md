@@ -1,5 +1,6 @@
 Esta semana hemos aprendido:
-
+- El funcionamiento de estructuras simples.
+- Técnicas de implementación de estructuras.
 
 
 <details>
