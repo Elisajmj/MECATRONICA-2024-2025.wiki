@@ -3,6 +3,38 @@ Esta semana hemos aprendido:
 - Técnicas de implementación de estructuras.
 
 
+En la sesión anterior hicimos un análisis de nuestra propia mano:
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/acd73bdb-42ca-4789-8476-2e584f741280" width="300">
+</p>
+
+
+Diseño de la pinza 2D
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/b2bfc103-a236-4fe2-97da-3f6a0949387f" width="300">
+</p>
+
+
+Tras ello, importamos nuestro diseño de Inkspace en FreeCAD, extruimos las piezas.
+
+<br>
+<br>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/9ce4d522-c5d4-475c-8746-ad096f0f9424" width="300">
+</p>
+
+
+## Modelado alámbrico
+
+Nos quedamos sólo con los puntos de interes y unirlos mediante líneas de longuitud fija.
+
+
+![barras](https://github.com/user-attachments/assets/62dea902-1bda-47df-acfe-41237cf8477b)
+
+
 <details>
 
 <summary><b>Tareas</b></summary>
