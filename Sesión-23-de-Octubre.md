@@ -39,3 +39,23 @@ El circuito anterior lo ampliamos a 2 LEDs.
 <img src="https://github.com/user-attachments/assets/28bfc38f-9fba-474c-9f3b-49f1333e4b08"
 width="600">
 </p>
+
+
+## Puesta en marcha de KiCad
+
+Para instalar KiCad entramos en la siguiente página: [KidCad](https://www.kicad.org/)
+
+Tenemos que seguir los siguentes pasos para instarlo (Hay que asegurarse que utilizamos la version 8.0):
+
+``` sh
+sudo add-apt-repository ppa:kicad/kicad-8.0-releases
+sudo apt update
+sudo apt install kicad
+```
+
+Tras la instalación ya podemos utilizar KiCad
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/16970a37-d999-4156-b617-15d6447d0ade"
+width="600">
+</p>
