@@ -30,3 +30,12 @@ Realizando todos los pasos anteriores, nos queda el siguente circuito:
 ![image](https://github.com/user-attachments/assets/89eb936e-d851-4fdb-9ade-e227d59dc040)
 
 ## Proceso de diseño
+
+Nuestro objetivo es hacer placas con dos o más LEDs y para ello lo primero que hay que hacer es diseñar el esquema de circuito.
+
+El circuito anterior lo ampliamos a 2 LEDs.
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/28bfc38f-9fba-474c-9f3b-49f1333e4b08"
+width="600">
+</p>
