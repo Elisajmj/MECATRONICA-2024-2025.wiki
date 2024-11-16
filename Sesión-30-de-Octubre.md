@@ -18,3 +18,7 @@ width="600">
 <img src="https://github.com/user-attachments/assets/49480ee8-2a0f-4e08-ac8c-f23432b90794"
 width="600">
 </p>
+
+Tras conocer los elementos de la FPGA, comprobamos su funcionamiento.
+
+Como no vamos a utilizar la FPGA para nuestro proyecto, no he intalado todo lo que se pide pero he aprendido cómo se hace.
