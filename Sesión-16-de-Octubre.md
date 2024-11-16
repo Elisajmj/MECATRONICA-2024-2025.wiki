@@ -26,13 +26,21 @@ Tras ello, importamos nuestro diseño de Inkspace en FreeCAD, extruimos las piez
   <img src="https://github.com/user-attachments/assets/9ce4d522-c5d4-475c-8746-ad096f0f9424" width="300">
 </p>
 
+<br>
 
 ## Modelado alámbrico
 
 Nos quedamos sólo con los puntos de interes y unirlos mediante líneas de longuitud fija.
 
+<br>
 
 ![barras](https://github.com/user-attachments/assets/62dea902-1bda-47df-acfe-41237cf8477b)
+
+<br>
+
+## Pinzas simples simétricas
+
+![simetria](https://github.com/user-attachments/assets/792b14ee-41f2-4302-a811-c2f84c6e4395)
 
 
 <details>
@@ -46,13 +54,13 @@ Utilizando la misma metodología de diseño empleada en el apartado [Pinzas simp
 
 Sigue estos pasos:
 
-- [ ] Haz dos fotos de tu mano con los dedos índice y pulgar en las posiciones de cerrado y abierto.
-- [ ] Usando la técnica de calcar, dibuja en formato vectorial la mano en ambas posiciones, en capas separadas.
-- [ ] Obtén los puntos principales: centro de rotación, extremos de los dedos y límites del dibujo en general.
-- [ ] A partir de los puntos principales haz un boceto de las piezas que formarán tu pinza.
-- [ ] Elige una medida de referencia en el sisema real (mano) y aplícala en tu diseño. Haz un escalado para que el dibujo esté a tamaño real.
-- [ ] Importa las piezas (svg) en Freecad y extrúyelas para darles volúmen.
-- [ ] Usando geometría constructiva crea las piezas para tener el ensamblaje de la pinza real, que se pueda construir.
+- [x] Haz dos fotos de tu mano con los dedos índice y pulgar en las posiciones de cerrado y abierto.
+- [x] Usando la técnica de calcar, dibuja en formato vectorial la mano en ambas posiciones, en capas separadas.
+- [x] Obtén los puntos principales: centro de rotación, extremos de los dedos y límites del dibujo en general.
+- [x] A partir de los puntos principales haz un boceto de las piezas que formarán tu pinza.
+- [x] Elige una medida de referencia en el sisema real (mano) y aplícala en tu diseño. Haz un escalado para que el dibujo esté a tamaño real.
+- [x] Importa las piezas (svg) en Freecad y extrúyelas para darles volúmen.
+- [x] Usando geometría constructiva crea las piezas para tener el ensamblaje de la pinza real, que se pueda construir.
 - [ ] Haz un despiece para dejarlo documentado.
 
 <br>
