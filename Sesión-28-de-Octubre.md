@@ -45,3 +45,24 @@ Información que hemos añadido:
 width="500">
 </p>
 
+<br>
+
+Empezamos a crear el esquema con KiCad:
+
+<br>
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/a34019f4-13f9-4b03-82d8-c90248c3e0a0"
+width="500">
+</p>
+
+<br>
+
+Esquema finalizado
+
+<br>
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/ae7f04c9-06fe-43b6-95a3-002ff8ba950c"
+width="500">
+</p>
