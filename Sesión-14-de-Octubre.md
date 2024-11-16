@@ -1,6 +1,6 @@
 Esta semana hemos aprendido:
 - Entender el funcionamiento mecánico de garras simples.
-- Aprender técnicas de implementación de garras
+- Aprender técnicas de implementación de garras.
 
 <br>
 
